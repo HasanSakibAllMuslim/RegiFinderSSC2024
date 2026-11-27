@@ -1,0 +1,6 @@
+{
+  "name": "ResultFinder — Mymensingh Board",
+  "description": "Mobile-ready academic result locator for Mymensingh Education Board HSC 2026 with offline saved marksheets and PWA support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
